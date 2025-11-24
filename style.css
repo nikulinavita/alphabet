@@ -1,0 +1,32 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  height: 100vmin;
+  width: 100vmin;                
+  margin: auto;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+}
+
+div {
+  width: calc(100vmin / 5);                
+  height: calc(100vmin / 5);               
+  float: left;               
+  text-align: center;  
+  line-height: calc(100vmin / 5); 
+  font-size: 24px;           
+}
+
+
+div:nth-child(odd) {
+  background-color: #FFCF73; 
+  color: #6B8FD4;            
+}
+
+div:nth-child(even) {
+  background-color: #6B8FD4; 
+  color: #FFCF73;            
+}
